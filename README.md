@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/poisesight-readme-header.png" alt="PoiseSight — See clearly. Act with poise." width="100%">
+</p>
+
 # PoiseSight
 
 [中文说明](./README.zh-CN.md)
