@@ -1,85 +1,78 @@
 # PoiseSight
 
-PoiseSight is an AI-native trading intelligence workspace designed to help traders research markets, analyze risk, test ideas, and make more disciplined decisions from one desktop application.
+[中文说明](./README.zh-CN.md)
 
-It combines an interactive AI Agent, live market context, visual analysis tools, and broker integrations in a local-first desktop experience.
+PoiseSight is an AI-native trading decision workspace that helps traders turn market information, trading ideas, and portfolio context into clearer, more disciplined decisions.
 
-## What PoiseSight Can Do
+Instead of switching between disconnected research tools, charts, option calculators, and account views, traders can work with an AI Agent that brings the relevant context together in one place.
+
+## Make Better Trading Decisions
+
+PoiseSight is designed to help answer the questions that matter before and after a trade:
+
+- What is happening in this market or symbol?
+- What evidence supports or challenges my idea?
+- What could go wrong, and how much risk am I taking?
+- How does this option position behave across different outcomes?
+- Am I following my plan or reacting emotionally?
+- What can I learn from this decision afterward?
+
+## Product Capabilities
 
 ### AI Trading Agent
 
-Ask questions in natural language, investigate a symbol, compare scenarios, review risk, or turn a trading idea into a structured analysis. The Agent can use specialized tools, inspect workspace files, and continue multi-step tasks while keeping the analysis visible in the conversation.
+Discuss markets and trading ideas in natural language. The Agent can break down a question, gather relevant information, compare scenarios, and turn a broad idea into a structured decision process.
 
-### Market and Research Intelligence
+### Market Intelligence
 
-PoiseSight connects the Agent to dedicated Server capabilities for:
+Explore quotes, price history, market activity, rankings, calendars, screeners, and broader market conditions. PoiseSight helps connect individual price moves with the context around them.
 
-- Quotes and market snapshots
-- Candlesticks and historical price data
-- Market calendars, rankings, metrics, and analysis
-- Screeners and instrument discovery
-- Company profiles, fundamentals, news, and announcements
-- Economic and financial calendars
-- Options, warrants, and related market data
+### Company and Market Research
 
-### Interactive Charts
+Review company profiles, fundamentals, news, announcements, financial events, and macroeconomic information without losing the thread of the original trading question.
 
-Create and update interactive candlestick, line, area, and bar charts directly from an Agent conversation. Charts remain available in the workspace so market context and conclusions can be reviewed together.
+### Interactive Chart Analysis
 
-### Options Payoff Analysis
+Create and update candlestick, line, area, and bar charts as part of the conversation. Use visual context to examine trends, compare instruments, and explain important market behavior.
 
-Visualize option expiration payoff and profit-and-loss scenarios. PoiseSight can compare multiple contracts, separate materially different positions, and help explain risk, breakeven levels, and possible outcomes.
+### Options Intelligence
 
-### Broker Connections
+Explore option data and evaluate expiration payoff and profit-and-loss scenarios. Compare contracts or positions, identify breakeven levels, and understand how risk changes across possible outcomes.
 
-Connect multiple named broker accounts from the application settings:
+### Strategy and Risk Analysis
 
-- `longbridge` provides approved read-only account, asset, watchlist, alert, sharelist, and owned-topic research capabilities.
-- Tiger OpenAPI supports account and position queries, plus explicitly requested paper-account trading.
+Turn a trading plan into explicit assumptions, risks, and decision checkpoints. PoiseSight can help challenge a thesis, compare alternative actions, and make trade-offs easier to see before capital is committed.
 
-Broker credentials are encrypted and stored locally. Tiger production-account writes are blocked by the desktop runtime.
+### Portfolio-Aware Insights
 
-### Local Workspace and Extensibility
+Connect supported broker accounts to review positions, assets, balances, watchlists, and other account context. Where supported, PoiseSight can also assist with explicitly requested paper-account trading.
 
-The Agent works inside a dedicated local workspace and can use files, Skills, and bundled Plugins. Optional shell access is disabled by default and can be enabled explicitly for trusted workspaces.
+### Personal Trading Workspace
 
-## Privacy and Security
+Keep research, charts, analysis files, and reusable workflows together. PoiseSight gives the Agent a persistent workspace so decisions can build on prior context instead of starting from scratch each time.
 
-- Broker credentials remain on the local device.
-- Upstream model credentials are managed by the Server and are not stored in the desktop client.
-- Model requests use `store: false`.
-- File tools are restricted to the configured Agent workspace.
-- High-risk production trading operations are restricted at the desktop runtime layer.
+## Who PoiseSight Is For
 
-## Architecture
+PoiseSight is built for self-directed traders who want to:
 
-```text
-React + TypeScript interface
-            |
-         Tauri IPC
-            |
-      Rust desktop core
-            |
-  Server APIs + local tools + broker Plugins
-```
+- Research ideas more efficiently
+- Improve risk awareness before entering a trade
+- Analyze options with clearer payoff context
+- Reduce impulsive and emotionally driven decisions
+- Build a more consistent trading process
+- Review decisions and improve over time
 
-## Downloads
+## Available Platforms
 
-Download the latest release for your platform from [GitHub Releases](https://github.com/red-chen/PoiseSight/releases/latest):
+PoiseSight is available for:
 
 - macOS — Apple Silicon
 - macOS — Intel
 - Windows — x64
-- Linux — x64 AppImage or Debian package
+- Linux — x64
 
-## Installation Notes
-
-The macOS packages use ad-hoc signatures and are not notarized. The Windows package is not certificate-signed. Your operating system may display a security warning during installation.
+Download the latest version from [GitHub Releases](https://github.com/red-chen/PoiseSight/releases/latest).
 
 ## Disclaimer
 
-PoiseSight is a research and decision-support tool. It does not provide financial advice, and no analysis or generated output guarantees investment performance. You are responsible for reviewing all information and trading decisions.
-
-## License
-
-See [LICENSE](./LICENSE).
+PoiseSight is a research and decision-support product. It does not provide financial advice, and no analysis or generated output guarantees investment performance. You remain responsible for reviewing all information and making your own trading decisions.
